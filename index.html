@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مركز axperts للصيانة | صيانة أجهزة منزلية معتمدة</title>
+  <meta name="description" content="مركز axperts للصيانة – صيانة معتمدة لجميع أجهزتك المنزلية. ثلاجات، غسالات، مكيفات، شاشات، بوتاجازات وأكثر." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== زر واتساب عائم ===== -->
+  <a class="wa-float" href="https://wa.me/201118367570" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.557 4.126 1.526 5.864L0 24l6.316-1.497A11.933 11.933 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.797 9.797 0 0 1-5.027-1.384l-.36-.214-3.742.888.938-3.645-.234-.375A9.801 9.801 0 0 1 2.182 12C2.182 6.573 6.573 2.182 12 2.182S21.818 6.573 21.818 12 17.427 21.818 12 21.818z"/>
+    </svg>
+    تواصل واتساب
+  </a>
+
+  <!-- ===== الشريط العلوي (Navbar) ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+
+        <!-- اللوجو -->
+        <a href="#" class="brand">
+          <div class="logo-box">
+            <span class="logo-text"> axperts maintenance </span>
+            <span class="logo-sub">مركز الخدمه و الصيانة</span>
+          </div>
+        </a>
+
+        <!-- روابط التنقل -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#appliances">الأجهزة</a></li>
+          <li><a href="#why">من نحن</a></li>
+          <li><a href="#steps">كيف نعمل</a></li>
+          <li><a href="#team">فريقنا</a></li>
+          <li><a href="#reviews">آراء العملاء</a></li>
+          <li><a href="#contact" class="nav-cta">اتصل بنا</a></li>
+        </ul>
+
+        <!-- زر القائمة للجوال -->
+        <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== قسم الهيرو (Hero) ===== -->
+  <section class="hero" id="home">
+    <!-- خلفية الهيرو -->
+    <img class="hero-bg" src="images/hero.png" alt="مركز axperts للصيانة" loading="eager" />
+    <div class="hero-overlay"></div>
+
+    <!-- محتوى الهيرو -->
+    <div class="hero-content container">
+      <span class="hero-badge">🏆 مركز الخدمه و الصيانة  رقم 1</span>
+      <h1>مركز axperts<br />للصيانة المنزلية</h1>
+      <p class="hero-sub">صيانة احترافية معتمدة لجميع أجهزتك المنزلية تكييفات و ثلاجات و غسالات وايس ميكر <br />بضمان حقيقي وخدمة تصل إليك أينما كنت</p>
+
+      <!-- أرقام الهاتف -->
+      <div class="hero-phones">
+        <a class="phone-chip" href="tel:01118367570">📞 01118367570</a>
+      
+        <a class="phone-chip" href="tel:01280004106">📞 01280004106</a>
+      </div>
+
+      <!-- أزرار الهيرو -->
+      <div class="hero-btns">
+        <a class="btn btn-green" href="https://wa.me/201118367570" target="_blank">
+          <i class="fab fa-whatsapp"></i> تواصل الآن
+        </a>
+        <a class="btn btn-outline" href="#services">
+          <i class="fas fa-tools"></i> اعرف خدماتنا
+        </a>
+      </div>
+    </div>
+
+    <!-- إحصائيات الهيرو -->
+    <div class="hero-stats">
+      <div class="container">
+        <div class="stats-row">
+          <div class="stat-item">
+            <span class="stat-num">+50,000</span>
+            <span class="stat-label">عميل راضٍ</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">+15</span>
+            <span class="stat-label">سنة خبرة</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">ضمان على الصيانة قطع غيار اصلية </span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">24/7</span>
+            <span class="stat-label">دعم فني مستمر</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قسم الخدمات (Services) ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="sec-tag">خدماتنا</span>
+        <h2>صيانة متكاملة لجميع أجهزتك</h2>
+        <p>نوفر خدمات صيانة احترافية لجميع أنواع الأجهزة المنزلية مع ضمان جودة الخدمة والقطع المستبدلة</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- بطاقة خدمة 1: مكيفات -->
+        <div class="srv-card featured">
+          <span class="srv-badge">⭐ الأكثر طلباً</span>
+          <div class="srv-icon"><i class="fas fa-wind"></i></div>
+          <h3>صيانة تكييفات</h3>
+          <p>صيانة شاملة لجميع أنواع التكييفات – اسبيلت ، شباك، مركزي. تنظيف وشحن غاز وإصلاح أعطال.</p>
+          <div class="srv-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+        <!-- بطاقة خدمة 2: ثلاجات -->
+        <div class="srv-card">
+          <div class="srv-icon"><i class="fas fa-temperature-low"></i></div>
+          <h3>صيانة ثلاجات وفريزر</h3>
+          <p>إصلاح مشاكل التبريد، تغيير الكمبريسور، إصلاح تسريب الغاز وجميع أعطال الثلاجات والفريزر.</p>
+          <div class="srv-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+        <div class="srv-card">
+          <div class="srv-icon"><i class="fas fa-temperature-low"></i></div>
+          <h3>صيانة ايس ميكر </h3>
+          <p>إصلاح مشاكل التبريد، تغيير الكمبريسور، إصلاح تسريب الغاز وجميع أعطال ايس ميكر .</p>
+          <div class="srv-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+        
+
+        <!-- بطاقة خدمة 3: غسالات -->
+        <div class="srv-card">
+          <div class="srv-icon"><i class="fas fa-tshirt"></i></div>
+          <h3>صيانة غسالات</h3>
+          <p>صيانة غسالات أتوماتيك وعادي – مشاكل الدوران، التصريف، الإلكترونيات، والأعطال الميكانيكية.</p>
+          <div class="srv-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+        <!-- بطاقة خدمة 4: شاشات وتلفزيون -->
+        <div class="srv-card">
+          <div class="srv-icon"><i class="fas fa-tv"></i></div>
+          <h3>صيانة شاشات وتلفزيون</h3>
+          <p>إصلاح شاشات LCD, LED, OLED – مشاكل الصوت والصورة، بورد الجهاز، مداخل الـ HDMI وأكثر.</p>
+          <div class="srv-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+        <!-- بطاقة خدمة 5: بوتاجازات -->
+        <div class="srv-card">
+          <div class="srv-icon"><i class="fas fa-fire-burner"></i></div>
+          <h3>صيانة بوتاجازات وأفران</h3>
+          <p>صيانة بوتاجازات غاز وكهرباء – إصلاح الشعلات، الترموستات، الفرن، والأعطال الكهربائية.</p>
+          <div class="srv-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+        <!-- بطاقة خدمة 6: غسالات أطباق وميكروويف -->
+        <div class="srv-card">
+          <div class="srv-icon"><i class="fas fa-utensils"></i></div>
+          <h3>صيانة سخانات وميكروويف</h3>
+          <p>صيانة سخانات مياه كهربائية وغاز، وصيانة أفران الميكروويف بجميع أنواعها وماركاتها.</p>
+          <div class="srv-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قسم لماذا نحن (Why Us) ===== -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-head light">
+        <span class="sec-tag">لماذا نحن</span>
+        <h2>ما يميزنا عن غيرنا</h2>
+        <p>نلتزم بتقديم أعلى مستويات الجودة والأمانة في كل خدمة نقدمها</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="why-icon"><i class="fas fa-certificate"></i></span>
+          <h3>فنيون معتمدون</h3>
+          <p>جميع فنيينا حاصلون على شهادات معتمدة ويخضعون لتدريب مستمر على أحدث الأجهزة والتقنيات.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon"><i class="fas fa-shield-halved"></i></span>
+          <h3>ضمان حقيقي</h3>
+          <p>نوفر ضمان على جميع الإصلاحات وقطع الغيار لمدة تصل إلى 12 شهراً. راحتك هي ضماننا.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon"><i class="fas fa-clock"></i></span>
+          <h3>خدمة 24/7</h3>
+          <p>نحن متاحون على مدار الساعة طوال أيام الأسبوع. اتصل بنا في أي وقت وسنصل إليك.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon"><i class="fas fa-dollar-sign"></i></span>
+          <h3>أسعار شفافة</h3>
+          <p>لا رسوم خفية ولا مفاجآت. نعطيك سعر الإصلاح قبل البدء وأنت تقرر بحرية تامة.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon"><i class="fas fa-bolt"></i></span>
+          <h3>استجابة سريعة</h3>
+          <p>نصل إليك في أسرع وقت. معظم الطلبات يتم الرد عليها خلال ساعة واحدة من الاتصال.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon"><i class="fas fa-star"></i></span>
+          <h3>قطع غيار أصلية</h3>
+          <p>نستخدم فقط قطع الغيار الأصلية المعتمدة لضمان أطول عمر لجهازك وأفضل أداء.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قسم الأجهزة (Appliances) ===== -->
+  <section class="appliances" id="appliances">
+    <div class="container">
+      <div class="section-head">
+        <span class="sec-tag">أجهزتنا</span>
+        <h2>تصليح كل ما في بيتك</h2>
+        <p>خبرة +15 سنة في صيانة جميع أنواع الأجهزة المنزلية من كل الماركات العالمية صيانة ايس ميكر و ثلاجات و ديب فريزر و غسالات و سخانات</p>
+      </div>
+
+      <div class="appliances-showcase">
+        <!-- صورة الأجهزة -->
+        <img class="appliances-img" src="images/appliances.png" alt="أجهزة منزلية" loading="lazy" />
+
+        <!-- قائمة الأجهزة -->
+        <div>
+          <div class="appliances-list">
+            <div class="app-item"><span>❄️</span> رقم مركز صيانة ثلاجات وفريزر و ايس ميكر بجميع الأنواع  </div>
+            <div class="app-item"><span>🌀</span> رقم مركز صيانة غسالات أتوماتيك و فوق أتوماتيك </div>
+            <div class="app-item"><span>💨</span> رقم مركز صيانة مكيفات سبليت وشباك ومركزي</div>
+            <div class="app-item"><span>📺</span> رقم مركز صيانة شاشات وتلفزيونات ذكية</div>
+            <div class="app-item"><span>🔥</span> رقم مركز صيانة بوتاجازات وأفران كهربائية وغاز</div>
+            <div class="app-item"><span>🌡️</span> رقم مركز صيانة سخانات مياه كهربائية وغاز</div>
+            <div class="app-item"><span>📡</span>رقم مركز صيانة ميكروويف وأفران الحمل الحراري</div>
+            <div class="app-item"><span>🍽️</span>رقم مركز صيانة غسالة أطباق</div>
+          </div>
+
+          <!-- أرقام الاتصال -->
+          <div class="phones-block">
+            <div class="phones-title">اتصل بنا الآن للحجز</div>
+            <a class="big-phone" href="tel:01118367570">📞 01118367570</a>
+            <a class="big-phone" href="tel:01280004106">📞 01280004106</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قسم خطوات العمل (Steps) ===== -->
+  <section class="steps" id="steps">
+    <div class="container">
+      <div class="section-head light">
+        <span class="sec-tag">كيف نعمل</span>
+        <h2>4 خطوات بسيطة فقط</h2>
+        <p>نجعل تجربة الصيانة سهلة وسريعة من أول اتصال حتى آخر ضمان</p>
+      </div>
+
+      <div class="steps-row">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>اتصل بنا</h3>
+          <p>اتصل أو تواصل معنا واحكي لنا المشكلة وسنرد عليك فوراً</p>
+          <div class="step-phones">
+            <a href="tel:01118367570">01118367570</a>
+            <a href="tel:01280004106">01280004106</a>
+          </div>
+        </div>
+
+        <div class="step-arrow">←</div>
+
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>نحدد موعد</h3>
+          <p>نحدد أنسب موعد ليك وبنوصلك في الوقت المحدد بدون تأخير</p>
+        </div>
+
+        <div class="step-arrow">←</div>
+
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>كشف وتشخيص</h3>
+          <p>الفني بيكشف الجهاز ويحدد المشكلة ويقدم سعر شفاف قبل الإصلاح</p>
+        </div>
+
+        <div class="step-arrow">←</div>
+
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>إصلاح وضمان</h3>
+          <p>نصلح الجهاز بأعلى جودة ونقدم ضمان حقيقي على الإصلاح وقطع الغيار</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قسم الفريق (Team) ===== -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="team-inner">
+
+        <!-- نص الفريق -->
+        <div class="team-text">
+          <span class="sec-tag">فريقنا</span>
+          <h2>فنيون محترفون في خدمتك</h2>
+          <p>فريقنا من أمهر الفنيين المدربين والمعتمدين على أعلى المستويات، نفتخر بتقديم خدمة احترافية حقيقية.</p>
+
+          <ul class="team-features">
+            <li><i class="fas fa-check-circle"></i> أكثر من 50 فني متخصص ومعتمد</li>
+            <li><i class="fas fa-check-circle"></i> تدريب مستمر على أحدث الأجهزة</li>
+            <li><i class="fas fa-check-circle"></i> خبرة تتجاوز 15 سنة في المجال</li>
+            <li><i class="fas fa-check-circle"></i> التزام بالمواعيد واحترام منزل العميل</li>
+            <li><i class="fas fa-check-circle"></i> شهادات معتمدة من الشركات الكبرى</li>
+          </ul>
+
+          <div class="team-phones">
+            <a class="btn btn-blue" href="tel:01118367570">
+              <i class="fas fa-phone"></i> احجز الآن
+            </a>
+            <a class="btn btn-green" href="https://wa.me/201118367570" target="_blank">
+              <i class="fab fa-whatsapp"></i> واتساب
+            </a>
+          </div>
+        </div>
+
+        <!-- صورة الفريق -->
+        <div class="team-img-wrap">
+          <img src="images/team.png" alt="فريق axperts للصيانة" loading="lazy" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== سلايدر الخدمات (Slider) ===== -->
+  <section class="slider-section" id="slider">
+    <div class="container">
+      <div class="section-head">
+        <span class="sec-tag">معرض خدماتنا</span>
+        <h2>شاهد خدماتنا بالصور</h2>
+      </div>
+    </div>
+
+    <!-- Marquee لا نهائي -->
+    <div class="marquee-outer" id="marqueeOuter">
+      <div class="marquee-track" id="marqueeTrack">
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_ac.png" alt="صيانة مكيفات" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-wind"></i></div>
+            <h3>صيانة تكييفات</h3>
+            <p>جميع أنواع تكييفات – اسبليت، شباك، مركزي</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_fridge.png" alt="صيانة ثلاجات" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-temperature-low"></i></div>
+            <h3>صيانة ثلاجات</h3>
+            <p>إصلاح مشاكل التبريد وتغيير الكمبريسور</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_washer.png" alt="صيانة غسالات" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-tshirt"></i></div>
+            <h3>صيانة غسالات</h3>
+            <p>أتوماتيك وعادي – جميع الأعطال والمشاكل</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_tv.png" alt="صيانة شاشات" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-tv"></i></div>
+            <h3>صيانة شاشات</h3>
+            <p>LCD, LED, OLED – صوت وصورة وبورد</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_stove.png" alt="صيانة بوتاجاز" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-fire-burner"></i></div>
+            <h3>صيانة بوتاجازات</h3>
+            <p>غاز وكهرباء – شعلات وترموستات وأفران</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_heater.png" alt="صيانة سخانات" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-fire"></i></div>
+            <h3>صيانة سخانات</h3>
+            <p>كهربائية وغاز – جميع الأحجام والماركات</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_microwave.png" alt="صيانة ميكروويف" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-wave-square"></i></div>
+            <h3>صيانة ميكروويف</h3>
+            <p>جميع الأنواع والأحجام – إصلاح سريع ومضمون</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_freezer.png" alt="صيانة فريزر" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-snowflake"></i></div>
+            <h3>صيانة فريزر</h3>
+            <p>جميع أعطال الفريزر – تبريد وكهرباء وغاز</p>
+          </div>
+        </div>
+
+        <div class="slide-card">
+          <div class="slide-img-wrap">
+            <img src="images/srv_dishwasher.png" alt="صيانة غسالة أطباق" loading="lazy" />
+            <div class="slide-overlay">
+              <a class="slide-cta" href="tel:01118367570">احجز الآن</a>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-icon"><i class="fas fa-utensils"></i></div>
+            <h3>صيانة غسالة أطباق</h3>
+            <p>إصلاح الضخ والتصريف والإلكترونيات</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قسم آراء العملاء (Reviews) ===== -->
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="sec-tag">آراء عملائنا</span>
+        <h2>ماذا يقول عملاؤنا عنا</h2>
+        <p>أكثر من 50,000 عميل راضٍ يثقون بخدمات axperts للصيانة</p>
+      </div>
+
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>خدمة ممتازة جداً. الفني وصل في الموعد المحدد وأصلح مشكلة الثلاجة في وقت قصير جداً. سعر مناسب وضمان حقيقي. أنصح بهم بشدة!</p>
+          <div class="reviewer">— أحمد محمد، القاهرة</div>
+        </div>
+
+        <div class="review-card featured-review">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>تعاملت معهم في صيانة المكيف وكانت التجربة رائعة. فني محترم ومتقن لعمله، وضمان 6 شهور على الإصلاح. هذا ما يميز الشركة الكبيرة.</p>
+          <div class="reviewer">— سارة أحمد، الإسكندرية</div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>الغسالة كانت بايظة من زمان وكنت خايف أصلحها. اتصلت بهم ووصلوا في ساعة واتصلحت ب أسعار معقولة جداً. شكراً axperts!</p>
+          <div class="reviewer">— محمود علي، الجيزة</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قسم التواصل (Contact) ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="sec-tag">تواصل معنا</span>
+        <h2>نحن دائماً في خدمتك</h2>
+        <p>تواصل معنا الآن وسنرد عليك في أسرع وقت ممكن</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-phone-volume"></i></div>
+          <h3>خط الصيانة الرئيسي</h3>
+          <a class="cphone" href="tel:01118367570">01118367570</a>
+          <a class="cphone" href="tel:01280004106">01280004106</a>
+          <p>متاح من 8 صباحاً حتى 10 مساءً</p>
+        </div>
+
+        <div class="contact-card featured-contact">
+          <div class="contact-icon" style="color: var(--green)"><i class="fab fa-whatsapp"></i></div>
+          <h3>واتساب للحجز السريع</h3>
+          <a class="cphone" href="https://wa.me/201118367570" style="color: var(--green)">تواصل على واتساب</a>
+          <p>رد فوري خلال دقائق</p>
+          <a class="btn btn-green wa-big" href="https://wa.me/201118367570" target="_blank">
+            <i class="fab fa-whatsapp"></i> ابدأ المحادثة الآن
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-triangle-exclamation"></i></div>
+          <h3>خط الطوارئ</h3>
+          <a class="cphone emergency" href="tel:01280004106">
+            <i class="fas fa-bell"></i> 01280004106
+          </a>
+          <p>للحالات الطارئة – متاح 24/7</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الفوتر (Footer) ===== -->
+  <footer class="footer">
+
+    <!-- تحذير مهم -->
+    <div class="footer-disclaimer">
+      <p>
+        <i class="fas fa-shield-halved"></i>
+        تنبيه: مركز axperts للصيانة هو مركز مستقل وليس توكيلاً رسمياً لأي شركة. نقدم خدمات صيانة متخصصة لجميع الماركات.
+      </p>
+    </div>
+
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- بيانات الشركة -->
+        <div class="footer-brand">
+          <div class="logo-text-footer">axperts</div>
+          <div class="logo-sub-footer">مركز الصيانة المعتمد</div>
+          <p>مركز axperts للصيانة – خبرة تتجاوز 15 عاماً في صيانة الأجهزة المنزلية. نفتخر بثقة أكثر من 50,000 عميل راضٍ في جميع أنحاء مصر.</p>
+        </div>
+
+        <!-- روابط سريعة -->
+        <div class="footer-links">
+          <h4>روابط سريعة</h4>
+          <a href="#services">خدماتنا</a>
+          <a href="#appliances">الأجهزة</a>
+          <a href="#why">لماذا نحن</a>
+          <a href="#steps">كيف نعمل</a>
+          <a href="#team">فريقنا</a>
+          <a href="#reviews">آراء العملاء</a>
+        </div>
+
+        <!-- معلومات التواصل -->
+        <div class="footer-contact">
+          <h4>تواصل معنا</h4>
+          <a href="tel:01118367570">📞 01118367570</a>
+          <a href="tel:01280004106">📞 01280004106</a>
+          <a href="tel:01280004106">🆘 01280004106 (طوارئ)</a>
+          <a href="https://wa.me/201118367570" target="_blank">💬 واتساب</a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 مركز axperts للصيانة – جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+  <script src="script.js"></script>
+
+</body>
+</html>
